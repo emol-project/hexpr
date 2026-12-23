@@ -28,7 +28,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.23445568"
     description: "Version 1.2.0"
-# TODO after the release: add the version 1.2.1 DOI from Zenodo
+  - type: doi
+    value: "10.5281/zenodo.25552022"
+    description: "Version 1.2.1"
 preferred-citation:
   type: article
   title: "hexpr: A Configuration State Function Based Hamiltonian Matrix Element Expression Library"
