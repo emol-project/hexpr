@@ -63,6 +63,13 @@ python validation/h2o_soci/pyscf_run.py
 
 The script prints computed vs. target values and exits 0 (PASS) or 1 (FAIL).
 
+## Other directories
+
+- [`rank1/`](rank1/README.md): checks of the rank-1 spin operators against
+  determinants.
+- [`safety/`](safety/README.md): sanitizers, valgrind, static analysis and
+  fuzzing.
+
 ## Notes
 
 - The OpenMolcas input file (`h2o_rasscf.inp`) and geometry (`h2o.xyz`) are
@@ -82,4 +89,4 @@ The script prints computed vs. target values and exits 0 (PASS) or 1 (FAIL).
 - Public API header: [`../c/include/hexpr.h`](../c/include/hexpr.h)
 - Python binding: [`../python/README.md`](../python/README.md)
 - Index encoding: [`../docs/PQRS_INDEX_SPEC.md`](../docs/PQRS_INDEX_SPEC.md)
-- Methodology paper: [DOI placeholder until preprint is up]
+- Methodology paper: [10.5281/zenodo.22977329](https://doi.org/10.5281/zenodo.22977329)

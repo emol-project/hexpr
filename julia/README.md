@@ -404,7 +404,7 @@ multi-word path where `nwords > 1`.
 - Python binding: [`../python/README.md`](../python/README.md)
 - Fortran binding: [`../fortran/README.md`](../fortran/README.md)
 - Ruby binding: [`../ruby/README.md`](../ruby/README.md)
-- Methodology paper: [DOI placeholder until preprint is up]
+- Methodology paper: [10.5281/zenodo.22977329](https://doi.org/10.5281/zenodo.22977329)
 - Full examples: [`../example_ci/`](../example_ci/) -- end-to-end CI
   calculations in Julia (H2 / STO-3G CAS(2,2) and H2O / 6-31G(d) SOCI)
 

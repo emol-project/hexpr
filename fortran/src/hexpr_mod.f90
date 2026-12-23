@@ -54,7 +54,7 @@ module hexpr_mod
   ! ----------------------------------------------------------------
   integer(c_int), parameter, public :: HEXPR_VMAJOR = 1_c_int
   integer(c_int), parameter, public :: HEXPR_VMINOR = 2_c_int
-  integer(c_int), parameter, public :: HEXPR_VPATCH = 0_c_int
+  integer(c_int), parameter, public :: HEXPR_VPATCH = 1_c_int
 
   ! ----------------------------------------------------------------
   ! Module save: version string cache

@@ -162,7 +162,7 @@ p, q, R = hexpr.rank1_pair([1, 2], [1, 1])     # bra "ud", ket "uu"
 
 ## 5. How it was checked
 
-- During development, the formulation was compared with determinants built
+- The formulation was compared with determinants built
   by `hexpr_csf_to_dets`: every `M`, every `m`, every `(p, q)` and every CSF
   pair up to 4 orbitals, all electron counts, `2S <= 4`. Results: `R`
   independent of `M` (Wigner-Eckart) to 9e-16; the rank-0 and rank-1
@@ -170,7 +170,9 @@ p, q, R = hexpr.rank1_pair([1, 2], [1, 1])     # bra "ud", ket "uu"
   tail factors of empty and doubly occupied orbitals equal to 1 for
   `2S <= 7`. Chains of up to four operators with final rank 0, 1 and 2 on
   4 orbitals follow `(-1)^(k+S'-S) sqrt(2S+1) prod_j L_j`.
-- The C evaluator against determinants: every pair and `(p, q)` up to 4
+  Scripts: `rank1_proto.py`, `rank1_extra.py` and `rankk_check.py` in
+  [validation/rank1](../validation/rank1/README.md).
+- The C evaluator against determinants (`check_c_rank1.py` there): every pair and `(p, q)` up to 4
   orbitals and random pairs at 6 and 8 orbitals, largest difference 4.4e-15.
 - `c/tests/test_rank1.c` (run by `make check`): the total-spin identity and
   the adjoint relation over every CSF pair up to 5 orbitals, the worked

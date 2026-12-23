@@ -49,13 +49,13 @@ int main(void)
     /* --- version --- */
     check_int("hexpr_version_major() == 1", hexpr_version_major(), 1);
     check_int("hexpr_version_minor() == 2", hexpr_version_minor(), 2);
-    check_int("hexpr_version_patch() == 0", hexpr_version_patch(), 0);
+    check_int("hexpr_version_patch() == 1", hexpr_version_patch(), 1);
     {
         const char *vs = hexpr_version_string();
-        int ok = vs && strcmp(vs, "1.2.0") == 0;
+        int ok = vs && strcmp(vs, "1.2.1") == 0;
         checks++;
         printf("  %-55s %s  (got '%s')\n",
-               "hexpr_version_string() == '1.2.0'", ok ? "PASS" : "FAIL", vs ? vs : "(null)");
+               "hexpr_version_string() == '1.2.1'", ok ? "PASS" : "FAIL", vs ? vs : "(null)");
         if (!ok) failures++;
     }
 

@@ -135,7 +135,7 @@ Source: [`c/wig/example.c`](wig/example.c)
 
 ## Library structure
 c/
-+-- include/hexpr.h          Public API header (v1.2.0; 1.0.0 and 1.1.0 declarations unchanged)
++-- include/hexpr.h          Public API header (v1.2.1; 1.0.0 to 1.2.0 declarations unchanged)
 +-- src/
 |   +-- common/              Shared utilities: fmt, darr, dhash, sort
 |   +-- loopgen/             DRT construction + Brooks expression
@@ -364,4 +364,4 @@ and are faster than evaluating both orders with `hexpr_pair_eval`.
 - Fortran binding: [`../fortran/README.md`](../fortran/README.md)
 - Julia binding: [`../julia/README.md`](../julia/README.md)
 - Ruby binding: [`../ruby/README.md`](../ruby/README.md)
-- Methodology paper: [DOI placeholder until preprint is up]
+- Methodology paper: [10.5281/zenodo.22977329](https://doi.org/10.5281/zenodo.22977329)

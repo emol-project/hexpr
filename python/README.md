@@ -408,4 +408,4 @@ PYTHONPATH=/opt/intel/.../pythonapi:/home/you/src/python \
 - Fortran binding: [`../fortran/README.md`](../fortran/README.md)
 - Julia binding: [`../julia/README.md`](../julia/README.md)
 - Ruby binding: [`../ruby/README.md`](../ruby/README.md)
-- Methodology paper: [DOI placeholder until preprint is up]
+- Methodology paper: [10.5281/zenodo.22977329](https://doi.org/10.5281/zenodo.22977329)

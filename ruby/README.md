@@ -422,7 +422,7 @@ multi-word path where `nwords > 1`.
 - Python binding: [`../python/README.md`](../python/README.md)
 - Fortran binding: [`../fortran/README.md`](../fortran/README.md)
 - Julia binding: [`../julia/README.md`](../julia/README.md)
-- Methodology paper: [DOI placeholder until preprint is up]
+- Methodology paper: [10.5281/zenodo.22977329](https://doi.org/10.5281/zenodo.22977329)
 
 ## Caveats
 

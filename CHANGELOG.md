@@ -4,6 +4,18 @@ All notable user-facing changes to hexpr are recorded here. Format loosely
 follows [Keep a Changelog](https://keepachangelog.com/); versions follow
 `HEXPR_VERSION_MAJOR.MINOR.PATCH` in `c/include/hexpr.h`.
 
+## [1.2.1] -- 2026-12-23
+
+No change to the library: the C sources differ from 1.2.0 only in the version
+number.
+
+### Added
+
+- `validation/rank1/`: the scripts that checked the rank-1 spin operators of
+  1.2.0, with a README that relates them to the C code. They compare the
+  formulation and `hexpr_rank1_pair` with determinants, and each reports
+  PASS or FAIL (`bash validation/rank1/run_all.sh`).
+
 ## [1.2.0] -- 2026-10-18
 
 ### Added

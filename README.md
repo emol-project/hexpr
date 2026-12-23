@@ -62,7 +62,8 @@ hexpr/
   so 38 are committed in-tree. Used by the C test harness; see
   [c/README.md](c/README.md) for how to fetch the remaining 4.
 - **validation/** -- PySCF + OpenMolcas cross-validation scripts
-  ([validation/README.md](validation/README.md)); `validation/safety/`, the
+  ([validation/README.md](validation/README.md)); `validation/rank1/`, checks
+  of the rank-1 spin operators against determinants; `validation/safety/`, the
   memory-safety checks of each release and their results.
 - **example_ci/** -- Worked end-to-end examples that drive hexpr to CI
   energies, with PySCF- and Psi4-based integral drivers (`run_pyscf.py`

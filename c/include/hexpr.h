@@ -18,7 +18,7 @@ extern "C" {
 /* ===== Versioning ============================================ */
 #define HEXPR_VERSION_MAJOR 1
 #define HEXPR_VERSION_MINOR 2
-#define HEXPR_VERSION_PATCH 0
+#define HEXPR_VERSION_PATCH 1
 
 const char *hexpr_version_string(void);
 int         hexpr_version_major (void);
