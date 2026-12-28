@@ -34,6 +34,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25552022"
     description: "Version 1.2.1"
+  - type: doi
+    value: "10.5281/zenodo.25712203"
+    description: "Version 1.2.2"
 preferred-citation:
   type: article
   title: "hexpr: A Configuration State Function Based Hamiltonian Matrix Element Expression Library"
