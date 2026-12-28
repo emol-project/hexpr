@@ -1,0 +1,58 @@
+# OpenMolcas reference for LiH / STO-3G CASCI(2,2)
+#
+# 1 sigma (Li 1s) inactive, 2 sigma and 3 sigma active; RHF orbitals.
+# hexpr keeps 1 sigma explicit (doubly occupied in every CSF), which gives
+# the same three singlet states.
+#
+# OpenMolcas input (lih_casci.input)
+# ----------------------------------
+* LiH / STO-3G, R = 1.5957 Angstrom, CASCI(2,2) in the RHF orbitals.
+* 1 sigma (Li 1s) inactive, 2 sigma and 3 sigma active, three singlet CSFs.
+* The native basis format reads bohr: 1.5957 / 0.52917721092 = 3.0154359770.
+&GATEWAY
+Title
+ LiH STO-3G CASCI(2,2)
+Basis set
+Li.STO-3G....
+Li   0.0000000000   0.0000000000   0.0000000000
+End of basis
+Basis set
+H.STO-3G....
+H    0.0000000000   0.0000000000   3.0154359770
+End of basis
+&SEWARD
+&SCF
+  QNRThreshold = 0.0
+  Threshold = 1.0d-10 1.0d-10 1.0d-10 1.0d-10
+&RASSCF
+  Spin = 1
+  Symmetry = 1
+  nActEl = 2 0 0
+  Inactive = 1
+  RAS2 = 2
+  CIRoot = 3 3 1
+  PRWF = 0.0
+  CIONLY
+
+
+# Reference values (Hartree)
+# --------------------------
+Nuclear repulsion:   0.9948810132
+RHF energy:         -7.8620020882
+Root 1:  -7.86226409
+Root 2:  -7.70758323
+Root 3:  -7.16552880
+
+# CI coefficients (magnitudes; the signs depend on the phases of the
+# orbitals and of the CSFs)
+# --------------------------
+#            20 (f,f,e)  ud (f,u,d)  02 (f,e,f)
+Root 1:      0.99975     0.00956     0.02012
+Root 2:      0.01242     0.98901     0.14730
+Root 3:      0.01849     0.14752     0.98889
+
+# The STO-3G exponents of PySCF have fewer digits than those of OpenMolcas
+# (Li: 0.6362897 and 0.6362897469). With the basis set built into PySCF,
+# hexpr gives -7.86226408, -7.70758320, and -7.16552872 (differences up to
+# 8e-8); with the OpenMolcas exponents and coefficients the three energies
+# agree to 5e-9.

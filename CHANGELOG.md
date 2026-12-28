@@ -4,6 +4,35 @@ All notable user-facing changes to hexpr are recorded here. Format loosely
 follows [Keep a Changelog](https://keepachangelog.com/); versions follow
 `HEXPR_VERSION_MAJOR.MINOR.PATCH` in `c/include/hexpr.h`.
 
+## [1.0.1] -- 2026-12-28
+
+No change to the library: the C sources differ from 1.0.0 only in the version
+number.
+
+### Fixed
+
+- `example_ci/h2_3csfs/` (`run.py`, `run_pyscf.py`, `run_psi4.py`, `run.jl`,
+  `run_fermi.jl`) and the `csf_subspace_eval` path of
+  `validation/csf2det_vs_pyscf.py`: `csf_subspace_eval` evaluates both
+  (I, J) and (J, I), and a term found in both orientations was added twice to
+  the Hamiltonian matrix. It is now counted once. The published H2 energies
+  were not affected, because the integrals multiplying the repeated terms
+  vanish by symmetry; with other molecules or orbitals the scripts gave wrong
+  energies.
+
+### Added
+
+- `example_ci/lih_3csfs/`: three explicit CSFs of LiH / STO-3G carried
+  through to numerical matrix elements, with an OpenMolcas reference.
+- `python/tests/test_subspace_assembly.py`: the assembly of the Hamiltonian
+  matrix from `csf_subspace_eval`, and `h2_3csfs/run.py`, checked against
+  determinants with integrals that have no spatial symmetry.
+
+### Documentation
+
+- The DOIs of the methodology paper and of the software replace the
+  placeholders in the READMEs and `CITATION.cff`.
+
 ## [1.0.0] -- 2026-09-26
 
 Initial public release.

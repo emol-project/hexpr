@@ -114,8 +114,13 @@ function tri_inv(t::Integer)
     return p, q
 end
 
+# The subspace call returns both (I, J) and (J, I) for each CSF pair. A term
+# found in both orientations has the same (ij, pqrs) and is counted once.
 H = zeros(Float64, ncsfs, ncsfs)
+seen = Set{Tuple{Int,Int}}()
 for k in 1:length(ij)
+    (ij[k], pqrs[k]) in seen && continue
+    push!(seen, (ij[k], pqrs[k]))
     # bra_pos / ket_pos are 0-based positions from hexpr; add 1 for Julia.
     I = Int(bra_pos[k]) + 1
     J = Int(ket_pos[k]) + 1

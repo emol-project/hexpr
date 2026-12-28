@@ -82,4 +82,4 @@ The script prints computed vs. target values and exits 0 (PASS) or 1 (FAIL).
 - Public API header: [`../c/include/hexpr.h`](../c/include/hexpr.h)
 - Python binding: [`../python/README.md`](../python/README.md)
 - Index encoding: [`../docs/PQRS_INDEX_SPEC.md`](../docs/PQRS_INDEX_SPEC.md)
-- Methodology paper: [DOI placeholder until preprint is up]
+- Methodology paper: [10.5281/zenodo.22977329](https://doi.org/10.5281/zenodo.22977329)

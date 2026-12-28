@@ -73,7 +73,7 @@ ncsfs = size(csfs, 1)
 # ---------------------------------------------------------------------------
 # hexpr: evaluate the CI Hamiltonian over the 3-CSF subspace.
 # Returns (ij, pqrs, coef, bra_pos, ket_pos); bra_pos/ket_pos are 0-based
-# positions into `csfs`. (ij is unused here -- we index H by bra_pos/ket_pos.)
+# positions into `csfs`. H is indexed by bra_pos/ket_pos.
 # ---------------------------------------------------------------------------
 HExpr.init()
 ij, pqrs, coef, bra_pos, ket_pos = HExpr.csf_subspace_eval(csfs; which=:full)
@@ -94,8 +94,13 @@ end
 # ---------------------------------------------------------------------------
 # Build H[I, J] (hexpr orbital indices 0-based; bra_pos/ket_pos 0-based).
 # ---------------------------------------------------------------------------
+# The subspace call returns both (I, J) and (J, I) for each CSF pair. A term
+# found in both orientations has the same (ij, pqrs) and is counted once.
 H = zeros(ncsfs, ncsfs)
+seen = Set{Tuple{Int,Int}}()
 for k in eachindex(ij)
+    (ij[k], pqrs[k]) in seen && continue
+    push!(seen, (ij[k], pqrs[k]))
     I = Int(bra_pos[k])
     J = Int(ket_pos[k])
     c = coef[k]

@@ -159,10 +159,17 @@ def assemble_h(ij_list, pqrs_list, coef_list, bra, ket,
                ncsfs, norb, h1eff, eri_act):
     """Shared assembly loop. When bra/ket are None, ij is the packed triangle
     index and is unpacked here (the Drt/Expression path); otherwise bra/ket
-    are used directly (the csf_subspace_eval path)."""
+    are used directly (the csf_subspace_eval path). That path returns both
+    (I, J) and (J, I) for each pair; a term found in both orientations has
+    the same (ij, pqrs) and is counted once."""
     n_oel = norb * (norb + 1) // 2
     H = np.zeros((ncsfs, ncsfs))
+    seen = set()
     for k in range(len(pqrs_list)):
+        if bra is not None:
+            if (ij_list[k], pqrs_list[k]) in seen:
+                continue
+            seen.add((ij_list[k], pqrs_list[k]))
         if bra is not None:
             I, J = int(bra[k]), int(ket[k])
         else:

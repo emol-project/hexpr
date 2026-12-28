@@ -135,7 +135,7 @@ Source: [`c/wig/example.c`](wig/example.c)
 
 ## Library structure
 c/
-+-- include/hexpr.h          Public API header (v1.0.0, frozen)
++-- include/hexpr.h          Public API header (v1.0.1; API frozen at v1.0.0)
 +-- src/
 |   +-- common/              Shared utilities: fmt, darr, dhash, sort
 |   +-- loopgen/             DRT construction + Brooks expression
@@ -358,4 +358,4 @@ decomposition convention, see [PAIR_API_SEMANTICS.md](../docs/PAIR_API_SEMANTICS
 - Fortran binding: [`../fortran/README.md`](../fortran/README.md)
 - Julia binding: [`../julia/README.md`](../julia/README.md)
 - Ruby binding: [`../ruby/README.md`](../ruby/README.md)
-- Methodology paper: [DOI placeholder until preprint is up]
+- Methodology paper: [10.5281/zenodo.22977329](https://doi.org/10.5281/zenodo.22977329)

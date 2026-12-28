@@ -16,7 +16,7 @@ The C implementation in `c/src/loopgen/expr.c` is authoritative.
 This encoding was originally developed under JSPS KAKENHI
 Grant Number JP16K05660 (PI: H. Honda, Kyushu University,
 FY2016-2017). See the accompanying methodology paper (DOI
-placeholder until preprint is up) for the formal description.
+10.5281/zenodo.22977329) for the formal description.
 
 Two helper functions appear throughout:
 
