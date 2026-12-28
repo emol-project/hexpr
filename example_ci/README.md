@@ -14,9 +14,12 @@ geometry or basis and re-run.
 | Directory | Method | System | API focus |
 |---|---|---|---|
 | [`h2_3csfs/`](h2_3csfs/) | full CI from 3 explicit CSFs | H2 / STO-3G / CAS(2,2) | `csf_subspace_eval` (high-level CSF-set API) |
+| [`lih_3csfs/`](lih_3csfs/) | CASCI(2,2) from 3 explicit CSFs, with the matrix elements printed | LiH / STO-3G | `csf_subspace_eval`, integrals in the order of `pqrs` |
 | [`h2o_soci/`](h2o_soci/) | SOCI(8,17) full CI | H2O / 6-31G(d), spherical | `Drt('soci', ...)` + `Expression.terms_full` |
 
-Each directory contains, for the same example:
+`lih_3csfs/` has one script, `run_pyscf.py` (the example of Section 6.2 of the
+paper), and the OpenMolcas reference `molcas_lih.ci.txt`. The other two
+directories each contain, for the same example:
 
 - Python entry point(s):
   - `h2_3csfs/` has three: `run.py` (hard-coded integrals, no PySCF
@@ -47,6 +50,7 @@ how hexpr is used from each binding.
 python example_ci/h2_3csfs/run.py           # hard-coded integrals, no PySCF
 python example_ci/h2_3csfs/run_pyscf.py     # PySCF, arbitrary geometry/basis
 python example_ci/h2_3csfs/run_psi4.py      # Psi4 instead of PySCF
+python example_ci/lih_3csfs/run_pyscf.py    # PySCF, LiH matrix elements
 python example_ci/h2o_soci/run_pyscf.py     # PySCF, the main H2O driver
 python example_ci/h2o_soci/run_psi4.py      # Psi4 instead of PySCF
 ```

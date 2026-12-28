@@ -182,7 +182,7 @@ for details.
 ### 6.1 example_ci
 
 The [example_ci/](example_ci/README.md) directory ships worked
-end-to-end examples (H2 and H2O SOCI) in Python, Julia, and Ruby.
+end-to-end examples (H2, LiH, and H2O SOCI) in Python, Julia, and Ruby.
 The examples are installed alongside the bindings at
 `$HEXPR_PREFIX/share/hexpr/example_ci/`, so they can be run from
 either the installed tree or the source repository.

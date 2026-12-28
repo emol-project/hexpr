@@ -93,8 +93,14 @@ def tri_inv(t):
     q = t - p * (p - 1) // 2
     return p, q
 
+# The subspace call returns both (I, J) and (J, I) for each CSF pair. A term
+# found in both orientations has the same (ij, pqrs) and is counted once.
 H = np.zeros((ncsfs, ncsfs))
+seen = set()
 for k in range(len(ij)):
+    if (ij[k], pqrs[k]) in seen:
+        continue
+    seen.add((ij[k], pqrs[k]))
     I, J = bra_pos[k], ket_pos[k]
     c = coef[k]
     if pqrs[k] < n_oel:

@@ -167,7 +167,8 @@ To cite the exact release you used, take its version DOI from the
 Zenodo record; v1.2.1 is
 [10.5281/zenodo.25552022](https://doi.org/10.5281/zenodo.25552022), v1.2.0 is
 [10.5281/zenodo.23445568](https://doi.org/10.5281/zenodo.23445568), v1.1.0 is
-[10.5281/zenodo.23308333](https://doi.org/10.5281/zenodo.23308333) and v1.0.0 is
+[10.5281/zenodo.23308333](https://doi.org/10.5281/zenodo.23308333), v1.0.1 is
+[10.5281/zenodo.25711202](https://doi.org/10.5281/zenodo.25711202) and v1.0.0 is
 [10.5281/zenodo.22974833](https://doi.org/10.5281/zenodo.22974833).
 GitHub's "Cite this repository" button gives the paper reference in APA
 and BibTeX form (from `CITATION.cff`).

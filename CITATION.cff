@@ -3,7 +3,7 @@ message: "If you use this software, please cite both the software and the method
 title: hexpr
 abstract: "C library and multi-language bindings for generating expressions of the CSF-based Hamiltonian matrix used in quantum-chemistry CI calculations, and the reduced matrix elements of spin-dependent (rank-1) one-electron operators between CSFs."
 type: software
-version: 1.2.1
+version: 1.2.2
 license: MIT
 repository-code: "https://github.com/emol-project/hexpr"
 url: "https://github.com/emol-project/hexpr"
@@ -13,7 +13,7 @@ authors:
     orcid: "https://orcid.org/0009-0004-7674-5540"
   - family-names: Noro
     given-names: Takeshi
-date-released: "2026-12-23"
+date-released: "2026-12-28"
 doi: "10.5281/zenodo.22974832"
 identifiers:
   - type: doi
@@ -22,6 +22,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.22974833"
     description: "Version 1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25711202"
+    description: "Version 1.0.1"
   - type: doi
     value: "10.5281/zenodo.23308333"
     description: "Version 1.1.0"

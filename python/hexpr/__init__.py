@@ -84,7 +84,7 @@ def shutdown() -> None:
 
 
 def version() -> str:
-    """Return the library version string, e.g. '1.2.1'."""
+    """Return the library version string, e.g. '1.2.2'."""
     raw = lib.hexpr_version_string()
     return raw.decode("utf-8") if raw else ""
 
